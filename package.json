@@ -32,7 +32,7 @@
   "devDependencies": {
     "@eslint/js": "^9.22.0",
     "@iwsdk/cli": "1.0.1",
-    "@iwsdk/reference": "1.0.1",
+    "@iwsdk/reference": "1.2.0",
     "@iwsdk/vite-plugin-dev": "1.0.1",
     "@meta-quest/metavr": "^1.8.1",
     "@playwright/test": "^1.52.0",
